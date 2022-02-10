@@ -1,4 +1,3 @@
-----
 . Welcome to the Haven-HomeSteaders wiki!
 
 This is going to be a documentation on how to 'play' the Game.
