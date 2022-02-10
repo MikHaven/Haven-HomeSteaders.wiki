@@ -40,7 +40,3 @@ Remember to increase the game time to move progress forward.
 You also have 'Moves' and resources to keep track of.  On each side of the screen is a list of all in-game resources and things (people, taxes and such)
 
 [In the Editor and some test builds you have unlimited resources.]  (For testing purposes)
-
-
-
-
