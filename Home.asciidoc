@@ -20,7 +20,7 @@ Welcome to the Haven-HomeSteaders wiki!
 
 . Click 'Play' > (Triangle Icon)
 
-. The 'Game' Creates a board full of Squares.  That you own, you Character is named 'Micaiah'
+. The 'Game' Creates a board full of Squares.  That you own, your Character is named 'Micaiah'
 
 . The Mouse Scroll wheel zooms the 'Board' in and out, using 'Local Scale'
 
