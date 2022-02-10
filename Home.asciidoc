@@ -6,6 +6,7 @@ Welcome to the Haven-HomeSteaders wiki!
 - Source Game: itch.io/SOON (TM)
 
 - Unity: 2019.4.34f.1 LTS
+- Unity: 2021.2.8f1 (Tested)
 - Import project into Unity
 - Open Folder Assets/HomeSteaders/
 
