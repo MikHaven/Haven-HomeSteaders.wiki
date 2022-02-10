@@ -8,6 +8,8 @@ Welcome to the Haven-HomeSteaders wiki!
 - Unity: 2019.4.34f.1 LTS
 - Unity: 2021.2.8f1 (Tested)
 - Import project into Unity
+- Import TMPPro TextMeshPro Essentials and/or Package
+
 - Open Folder Assets/HomeSteaders/
 
 . Double click on 'HomeStead UI Scene' (Unity Scene File with Icon)
