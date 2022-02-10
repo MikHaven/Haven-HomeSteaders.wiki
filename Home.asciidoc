@@ -1,13 +1,13 @@
-. Welcome to the Haven-HomeSteaders wiki!
+Welcome to the Haven-HomeSteaders wiki!
 
-This is going to be a documentation on how to 'play' the Game.
+- This is going to be a documentation on how to 'play' the Game.
 
-Source: https://github.com/MikHaven/Haven-HomeSteaders
-Source Game: itch.io/SOON (TM)
+- Source: https://github.com/MikHaven/Haven-HomeSteaders
+- Source Game: itch.io/SOON (TM)
 
-Unity: 2019.4.34f.1 LTS
-Import project into Unity
-Open Folder Assets/HomeSteaders/
+- Unity: 2019.4.34f.1 LTS
+- Import project into Unity
+- Open Folder Assets/HomeSteaders/
 
 . Double click on 'HomeStead UI Scene' (Unity Scene File with Icon)
 
